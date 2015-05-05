@@ -13,6 +13,7 @@ vMAJOR.MINOR.PATCH
  * Four levels of trace should be available: debug, info, warning and error.
  * All four levels of tracing should log in a file named AresBWAPI.log placed in the user folder.
  * Warnings and errors should also be printed directly in the game.
- * Entries in the log file should respect the following layout: LEVEL - DATETIME - MESSAGE - LOCATION.
- * Trace in the game should respect the following layout: LEVEL - MESSAGE
+ * Entries in the log file should respect the following layout: DATETIME - LEVEL - LOCATION - MESSAGE.
+ * Trace in the game should respect the following layout: LEVEL - MESSAGE.
  * Debug tracing calls should be NOOP if the library is built in release.
+ * Tracing calls should be NOOP when core library is being built for tests.
